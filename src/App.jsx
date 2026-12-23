@@ -37,7 +37,7 @@ function App() {
       <QueryClientProvider client={client}>
         {/* <ReactQueryDevtools initialIsOpen={false} /> */}
         <GlobalStyles />
-        <HashRouter>
+        <HashRouter basename="WildOasis">
           <Routes>
             <Route
               element={
