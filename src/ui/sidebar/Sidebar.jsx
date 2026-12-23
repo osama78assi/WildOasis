@@ -91,7 +91,7 @@ function Sidebar() {
         )}
         <Logo />
         <MainNav onNavigation={closeBar} />
-        {/* <Uploader /> */}
+        <Uploader />
       </StyledSidebar>
     </>
   );

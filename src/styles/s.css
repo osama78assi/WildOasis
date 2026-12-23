@@ -27,7 +27,6 @@ div [data-list="user"] > li:not(:fisrt-child):not(:last-child) button {
   border-top-right-radius: 0px;
 }
 
-div:ch
 
 /*
 // for bookings 
