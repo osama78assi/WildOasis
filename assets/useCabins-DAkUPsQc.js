@@ -1,1 +1,0 @@
-import{v as i}from"./index-UVehasnl.js";import{g as t}from"./apiCabins-BrmGWk9h.js";function u(){const n=["cabin"],{isPending:r,data:e,error:s}=i({queryKey:n,queryFn:t});return{isFetching:r,cabins:e,error:s,queryKey:n}}export{u};
